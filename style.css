@@ -1,0 +1,112 @@
+:root{
+  --bg:#0d0c0c;
+}
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+body{
+    background-color: #ffffff;
+}
+.custom-glass {
+  /* 0.5 ka matlab 50% opacity hai (0.1 se 0.9 tak adjust karein) */
+  background: rgba(25, 28, 55, 0.80); 
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(1px);
+  box-shadow: 0 1px 32px 0 rgba(0, 0, 0, 0.7);
+}
+.about-box {
+ 
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.color{
+    background: linear-gradient(135deg, #4f46e5 0%, #7579FF 50%, #9333ea 100%) !important;
+}
+#about {
+    background-image: url("/Vector 2.png");
+    background-size: cover;
+    background-position:  bottom;
+    background-repeat: no-repeat;
+    min-height:600px; width: 100%;
+}
+.about-box:hover {
+  transform: translateY(-10px); /* Box thora upar uthega */
+  box-shadow: 0 15px 30px rgba(117, 121, 255, 0.35); /* Bluish-purplish shadow */
+  background: linear-gradient(135deg, #4f46e5 0%, #7579FF 50%, #9333ea 100%) !important;
+  color: #ffffff !important; /* Text safed ho jayega */
+}
+.black{
+  color: var(--bg);
+}
+.blue{
+  color: #0087fd;
+  font-weight: 600;
+}
+.bluee{
+   background: linear-gradient(135deg, #7579FF 0%, #B224EF 100%);
+   color: #ffffff;
+}
+
+.line {
+  width: 100%;
+  background-color: #EDEEFF; 
+
+}
+.progress-circle {
+  
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  --progress-color: #3b82f6;
+  --stroke-width: 24px;
+}
+
+.progress-circle-text {
+  position: absolute;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+@keyframes fillProgress {
+  0% {
+    stroke-dashoffset: 333.01;
+  }
+  100% {
+    stroke-dashoffset: 83.25;
+  }
+}.progress-circle-indicator {
+ animation: fillProgress 2s ease-in-out infinite alternate;
+}
+
+.score{
+  width: 100%;
+}
+.my{
+  outline: #000000 solid 2px;
+ max-width: 100%;
+ width: 100%;
+  height: 100px;
+  background-color: #a92020;
+}
+.bg-img {
+      width: 100%;
+      height: 10%;
+}
+.custom-card {
+  background-color: #ffffff;
+  border: none; 
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.352) !important; 
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+.custom-card:hover{
+  transform: translatey(-5px);
+}
+.footerbg{
+    background: #EDEEFF;
+}
+
